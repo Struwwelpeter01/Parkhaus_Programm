@@ -44,3 +44,6 @@ try:
 except KeyboardInterrupt:
     print("\n\n🛑 Server wurde beendet.")
     sys.exit(0)
+
+
+#TEst1 kann gelöscht werden
